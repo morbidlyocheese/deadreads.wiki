@@ -2,9 +2,27 @@ Welcome to the deadreads wiki!
 ***
 Here are a lists of features planned to be implemented.
 
-- Books
-- Bookshelves
-- Review
-- Read Status (will read, have read, etc.)
-- **Bonus** Search across multiple models
-- **Bonus** Tags
+## Books
+- Create a book model: Author, Title, Publication Date, Publisher, Foreign Key(Read status)
+- Book Cover Art
+
+## Bookshelves
+- Display bookshelves of the user
+- USers can create their own shelves
+- Has 3 default shelves as user can change: Read, To Read, Currently Read
+- Able to add books to shelf
+
+## Review
+- Dedicated page per Book
+- Textarea for user review
+- Rating system of 5 stars -> Thumbs Up/Down as backup
+
+## Read Status (will read, have read, etc.)
+- Ability to add to shelf: Uses a dropdown menu to provide user with options
+
+## **Bonus** Search across multiple models
+- Find related books/users with an input
+
+## **Bonus** Tags
+- Text field to create subgenre for book
+- USers can group by tags
