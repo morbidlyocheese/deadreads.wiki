@@ -2,6 +2,11 @@ Welcome to the deadreads wiki!
 ***
 Here are a lists of features planned to be implemented.
 
+## New account creation: login and guest/demo login
+- Users can sign up, sign in, log out
+- Users can use a demo login to try the site
+- Users can't use certain features without loggin in
+
 ## Books
 - Create a book model: Author, Title, Publication Date, Publisher, Foreign Key(Read status)
 - Book Cover Art
