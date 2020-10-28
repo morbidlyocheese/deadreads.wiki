@@ -8,10 +8,10 @@ Here are a lists of features planned to be implemented.
 
 ## Bookshelves
 - Display bookshelves of the user
-- USers can create their own shelves
+- Users can create their own shelves
 - Has 3 default shelves: Read, To Read, Currently Read (Book can only be in one of these shelves)
 - Able to add books to shelf
-- User created shelves can be in default shelves AND user made shelf
+- User can create shelves (Book can still only be on a single shelf)
 
 ## Review
 - Dedicated page per Book
