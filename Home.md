@@ -4,7 +4,7 @@ Welcome to the deadreads wiki!
 
 This app will be based off of goodreads.
 
-deadreads, a goodreads clone, is a social media application that allows users to review horror books, add horror books to shelves and view reviews and profiles of other horror book lovers.
+deadreads, a goodreads clone, is a social media application that allows users to review horror books, add horror books to shelves(bookcrypts) and view reviews and profiles of other horror book lovers.
 
 ## [Feature List](https://github.com/djangothesolarboy/deadreads/wiki/Feature-Lists)
 List of features needed for the minimum viable product, MVP.

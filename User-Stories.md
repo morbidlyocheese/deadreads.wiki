@@ -1,6 +1,6 @@
-### Add a Book to Crypt
+### Add a Book to Bookcrypt
 ---
-As a **logged in user**, I want to be able to add a book to one of the default book shelves, or a crypt I make on my own, so that I can keep track of the books I am reading, have read, want to read, or etc.
+As a **logged in user**, I want to be able to add a book to one of the default bookcrypts, or a bookcrypt I make on my own, so that I can keep track of the books I am reading, have read, want to read, or etc.
 
 #### Questions
 - Will the user be able to add books to a crypt?
@@ -106,7 +106,7 @@ As a **logged in user**, I want to be able to view my profile page and other pro
 
 ### Search for users or books
 ---
-As a **logged in user**, I want to be able to search for another user or a book, so that I may connect with other users, or be able to search for a book to add to a crypt.
+As a **logged in user**, I want to be able to search for another user or a book, so that I may connect with other users, or be able to search for a book to add to a bookcrypt.
 
 #### Questions
 - Will the user be able to search for a book?
